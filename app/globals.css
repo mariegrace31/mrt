@@ -1,26 +1,86 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #000000;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.hero-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: min(88vw, 720px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f4f3f0 0%, #faf9f7 42%, rgb(255 255 255 / 0%) 70%);
+  content: "";
+  pointer-events: none;
+  transform: translate(-50%, -52%);
+}
+
+.hero-ornament {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  margin-bottom: 1.4rem;
+  color: #33312e;
+}
+
+.hero-ornament > span:not(.hero-ornament-mark) {
+  width: 2rem;
+  height: 1px;
+  background: #aaa7a1;
+}
+
+.hero-ornament-mark {
+  font-size: .72rem;
+}
+
+.hero-kicker {
+  max-width: calc(100vw - 2rem);
+  line-height: 1.5;
+}
+
+.hero-copy {
+  max-width: 36rem;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+  line-height: 1.7;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(8px);
+    opacity: 0.9;
+  }
+}
+
+.scroll-hint {
+  animation: float 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .scroll-hint {
+    animation: none;
+  }
 }
