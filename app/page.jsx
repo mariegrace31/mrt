@@ -11,8 +11,8 @@ const blocks = [
     paragraphs: [
       "Ce que je ressens pour toi est sincère et aucune situation que nous traversons ne peut changer la place que tu occupes dans mon cœur.",
       "Même lorsque les choses sont compliquées, même lorsque nous ne sommes pas sur la même longueur d'onde, mon amour pour toi ne peut pas disparaître.",
-      "Tu es quelqu'un dont la présence dans ma vie m'est précieuse et je ne voudrais jamais que les difficultés qu'on traverse te fassent douter de cela.",
-      "P.S. : J'aime trop cette photo. C'est maintenant ma photo préférée de toi.",
+      "Tu es quelqu'un dont la présence dans ma vie m'est précieuse et je ne voudrais jamais que les difficultés qu'on traverse te fassent douter de cela",
+      "P.S: J'aime trop cette phtoto. C'est maintenant ma photo préférée de toi.",
     ],
   },
   {
@@ -20,9 +20,9 @@ const blocks = [
     alt: "Precious qui embrasse ma main",
     title: "Tu me manques et le « nous » aussi.",
     paragraphs: [
-      "Je crois que ce qui me manque le plus, ce n'est pas seulement de te parler, mais c'est aussi tout ce qui vient avec nous. Nos petites habitudes, nos conversations, cette sensation de savoir que j'ai quelqu'un avec qui partager mes journées.",
-      "Ces derniers jours ont été parmi les plus difficiles depuis le début de notre relation, et cette distance émotionnelle n'est pas du tout facile.",
-      "Tu me manques beaucoup, bébé !",
+      "Je crois que ce qui me manque le plus ce n'est pas seulement de te parler mais c'est aussi tout ce qui vient avec nous. Nos petites habitudes, nos conversations, cette sensation de savoir que j'ai quelqu'un avec qui partager mes journées. ",
+      "Ces derniers jours ont été parmi les plus difficiles depuis le début de notre relation et cette distance émotionnelle n'est pas du tout facile.",
+      "Tu me manques beaucoup bebe!",
     ],
   },
   {
@@ -30,9 +30,9 @@ const blocks = [
     alt: "Nos mains réunies",
     title: "J'espère que ça te fera plaisir.",
     paragraphs: [
-      "Je ne sais pas si tu as forcément envie de recevoir ce genre de petite attention en ce moment, ni dans quel état d'esprit tu es en lisant ces mots. Mais j'avais envie de faire quelque chose pour toi parce que tu me manques.",
+      "Je ne sais pas si tu as forcément envie de recevoir ce genre de petite attention en ce moment ni dans quel état d'esprit tu es en lisant ces mots. Mais j'avais envie de faire quelque chose pour toi parce que tu me manques",
       "J'espère que ce petit website te fera plaisir, qu'il te donnera au moins un petit sourire et te rappellera qu'il y a quelqu'un qui pense très fort à toi.",
-      "C'est sûr que ça ne sera pas parfait vu que je n'ai pas toute ma tête là maintenant, mais j'espère que tu vas aimer quand même.",
+      "C'est sûr que ca ne sera pas parfait vu que j'ai pas toute ma tete là maintenant mais j'espère que tu vas aimer quand même.",
     ],
   },
 ];
@@ -49,14 +49,14 @@ export default function Home() {
         </span>
 
         <Reveal>
-          <p className="hero-kicker mb-6 text-lg font-bold uppercase tracking-[0.18em] text-black md:text-xl md:tracking-[0.4em]">
+          <p className="hero-kicker mb-6 text-lg font-bold uppercase tracking-[0.4em] text-black md:text-xl">
             Quelques mots juste pour toi,
           </p>
         </Reveal>
 
         <Reveal delay={500} className="mt-10 max-w-xl">
           <p className="hero-copy text-base leading-relaxed text-neutral-800 md:text-lg">
-            Honnêtement, je n'avais pas vraiment envie de travailler aujourd'hui,
+            Honnêtement je n'avais pas vraiment envie de travailler aujourd'hui
             mais j'avais envie de coder. Alors je me suis dit que j'allais en profiter pour te
             faire un petit truc parce que tu me manques beaucoup.
           </p>
